@@ -1,5 +1,5 @@
 ## Please cite [41] and one of others below when you use this code in your publications, website, SNS, etc.
-The reference numbers are equivalent to our publication list [here](http://www.ifs.tohoku.ac.jp/enerdyn/jp/result/index.html).
+The reference numbers are equivalent to those in our publication list [here](http://www.ifs.tohoku.ac.jp/enerdyn/jp/result/index.html).
   
 - MFR principle and weak flame
 
