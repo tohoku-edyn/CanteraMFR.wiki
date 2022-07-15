@@ -1,4 +1,5 @@
 Welcome to the CanteraMFR wiki!
 
-# How to cite
+[[How to cite|how-to-cite]]
+
 
